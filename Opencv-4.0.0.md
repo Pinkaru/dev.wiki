@@ -23,9 +23,9 @@ ____
 >> * BUILD_opencv_world=YES/NO          통합 lib 생성 옵션 opencv_world.lib
 >> * CMAKE_INSTALL_PREFIX=설치 경로      VS install 할 때 설치 경로 지정
 >> * DBUILD_SHARED_LIBS=ON/OFF          Shared Lib 생성 옵션
->> Git bash 예제
->>      `\nopencv $ mkdir build\n`
->>      `opencv/build $ ...`
+>> 3. Git bash 예제
+>> `opencv $ mkdir build`
+>> `opencv/build $ cmake ../ -DCMAKE_BUILD_TYPE=RELEASE -DBUILD_DOCS=ON -DBUILD_opencv_world=YES -DCMAKE_INSTALL_PREFIX=c:\\dev\\opencv`
 > 4. 
 
 
