@@ -24,7 +24,7 @@ ____
 >> * CMAKE_INSTALL_PREFIX=설치 경로      VS install 할 때 설치 경로 지정
 >> * DBUILD_SHARED_LIBS=ON/OFF          Shared Lib 생성 옵션
 >> Git bash 예제
->>      `opencv $ mkdir build`
+>>      `\nopencv $ mkdir build\n`
 >>      `opencv/build $ ...`
 > 4. 
 
