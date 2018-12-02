@@ -1,3 +1,4 @@
+
 #정리노트 Wiki
 ____
 
@@ -5,7 +6,7 @@ ____
 
 ### Opencv
 _____
-> Opencv 개발환경 설정: ver-4.0.0
+> [https://github.com/Pinkaru/dev/wiki/Opencv-4.0.0]Opencv 개발환경 설정: ver-4.0.0
 >> * Source Download
 >> * CMake build
 >> * Visual Studio Install
