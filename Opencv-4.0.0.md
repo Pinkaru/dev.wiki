@@ -15,8 +15,17 @@ ____
 * Build 순서
 > 1. Build 폴더 생성 
 > 2. CMake 옵션 지정
->> 1. 
-> 3. 
+>>  *-D 옵션 지정*
+>> * MAKE_BUILD_TYPE=RELEASE/DEBUG      빌드 타입 지정
+>> * BUiLD_DOCS=ON/OFF                  문서 생성
+>> * BUILD_EXAMPLES=ON/OFF              예제 생성 - 실행파일
+>> * BUILD_opencv_apps=ON/OFF           앱 생성
+>> * BUILD_opencv_world=YES/NO          통합 lib 생성 옵션 opencv_world.lib
+>> * CMAKE_INSTALL_PREFIX=설치 경로      VS install 할 때 설치 경로 지정
+>> * DBUILD_SHARED_LIBS=ON/OFF          Shared Lib 생성 옵션
+>> Git bash 예제
+>>      opencv $ mkdir build
+>>      opencv/build $ ...
 > 4. 
 
 
