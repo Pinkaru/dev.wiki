@@ -38,3 +38,6 @@ ____
 >> * C/C++ -> 일반 -> 추가 포함 디렉터리:           Opencv Include 폴더 추가
 >> * 링커 -> 일반 -> 추가라이브러리 디렉터리:        Opencv\설치환경(x86)\vc\lib
 >> * 링커 -> 입력 -> 추가 종속성:                   opencv_world.lib 또는 필요 라이브러리
+
+
+* Test: git commit
