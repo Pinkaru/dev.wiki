@@ -33,6 +33,15 @@
     * Erich Gamma, Richard Helm, Ralph Johnson, John Vissides
     * 디자인 패턴을 구체화 하고 체계화 함
     * 23가지 패턴 
-    
+
 |<center>Creational</center>|<center>Structural</center>|<center>Behavioral</center>|
+
 |추상 팩토리(Abstract Factory)|어댑터(Adapter)|책임연쇄(Chain of Responsibility)|
+
+| 항목 1 | 항목 2 | 항목 3 | 항목 4 |
+
+| ---
+
+| 내용 11 | 내용 12 | 내용 13 | 내용 14 |
+
+| 내용 21 | 내용 22 | 내용 23 | 내용 24 |
