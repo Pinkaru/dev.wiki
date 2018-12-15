@@ -38,6 +38,8 @@
 
 |추상 팩토리(Abstract Factory)|어댑터(Adapter)|책임연쇄(Chain of Responsibility)|
 
-| First Header | Second Header | Third Header | | :------------ | :-----------: | -------------------: | | First row | Data | Very long data entry | | Second row | **Cell** | *Cell* | | Third row | Cell that spans across two columns || [Table caption, works as a reference][section-mmd-tables-table1]
+| First Header | Second Header | Third Header | 
+
+| :------------ | :-----------: | -------------------: | | First row | Data | Very long data entry | | Second row | **Cell** | *Cell* | | Third row | Cell that spans across two columns || [Table caption, works as a reference][section-mmd-tables-table1]
 
 출처: http://poorman.tistory.com/352 [poorman]
