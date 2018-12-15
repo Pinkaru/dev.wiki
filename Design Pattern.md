@@ -1,4 +1,4 @@
-#Design Pattern
+# Design Pattern
 
 ## 디자인 패턴이란?
 
@@ -33,5 +33,6 @@
     * Erich Gamma, Richard Helm, Ralph Johnson, John Vissides
     * 디자인 패턴을 구체화 하고 체계화 함
     * 23가지 패턴 
+    
 |<center>Creational</center>|<center>Structural</center>|<center>Behavioral</center>|
 |추상 팩토리(Abstract Factory)|어댑터(Adapter)|책임연쇄(Chain of Responsibility)|
