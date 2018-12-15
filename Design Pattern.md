@@ -38,10 +38,6 @@
 
 |추상 팩토리(Abstract Factory)|어댑터(Adapter)|책임연쇄(Chain of Responsibility)|
 
-| 항목 1 | 항목 2 | 항목 3 | 항목 4 |
+| First Header | Second Header | Third Header | | :------------ | :-----------: | -------------------: | | First row | Data | Very long data entry | | Second row | **Cell** | *Cell* | | Third row | Cell that spans across two columns || [Table caption, works as a reference][section-mmd-tables-table1]
 
-| ---
-
-| 내용 11 | 내용 12 | 내용 13 | 내용 14 |
-
-| 내용 21 | 내용 22 | 내용 23 | 내용 24 |
+출처: http://poorman.tistory.com/352 [poorman]
